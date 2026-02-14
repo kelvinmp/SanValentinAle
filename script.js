@@ -55,6 +55,16 @@ noBtn.addEventListener("mouseover", () => {
     noBtn.style.transform = `translate(${moveX}px, ${moveY}px)`;
 });
 
+// Cambia la línea del evento 'mouseover' por esta:
+noBtn.addEventListener("touchstart", moveButton);
+noBtn.addEventListener("mouseover", moveButton);
+
+function moveButton() {
+    const min = 50; // Distancia más corta para que no se salga de la pantalla del cel
+    const max = 150;
+    // ... resto de tu código de movimiento
+}
+
 yesBtn.addEventListener("click", () => {
     title.textContent = "Echooooo <3";
 

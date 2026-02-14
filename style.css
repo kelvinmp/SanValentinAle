@@ -107,8 +107,8 @@ p {
 /* buttons */
 .buttons {
     display: flex;
-    gap: 15px; /* menos espacio en móvil */
-    flex-wrap: wrap; /* que se acomoden si no caben */
+    gap: 15px; 
+    flex-wrap: wrap; 
     justify-content: center;
     position: relative;
 }
